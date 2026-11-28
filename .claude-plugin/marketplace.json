@@ -58,7 +58,7 @@
     },
     {
       "name": "cosmic-skills",
-      "description": "My own skills: epic-flow runs a project as a GitHub epic with a sub-issue and a branch per macro-step (at most two cheap subagents, no co-author lines, stops before merging the epic), and update-plugins refreshes marketplaces and plugins and cleans the cache.",
+      "description": "My own skills: epic-flow runs a project as a GitHub epic with a sub-issue and a branch per macro-step, each merged through its own pull request, and the plan on the omniboard board (at most two cheap subagents, no co-author lines, stops before merging the epic), and update-plugins refreshes marketplaces and plugins and cleans the cache.",
       "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/cosmic-skills.git" },
       "category": "productivity",
       "keywords": ["skills", "workflow", "github", "issues", "plugins"]
