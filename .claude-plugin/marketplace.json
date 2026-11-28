@@ -62,6 +62,13 @@
       "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/cosmic-skills.git" },
       "category": "productivity",
       "keywords": ["skills", "workflow", "github", "issues", "plugins"]
+    },
+    {
+      "name": "plugin-presets",
+      "description": "Presets of plugins, MCP servers and skills, switched with a click: tick two and the union of both is on. A local page to create, edit and delete them, a pane to pick, and a command and tool so Claude can apply one (never edit or delete).",
+      "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/plugin-presets.git" },
+      "category": "productivity",
+      "keywords": ["presets", "plugins", "mcp", "skills", "profiles", "mod"]
     }
   ]
 }
