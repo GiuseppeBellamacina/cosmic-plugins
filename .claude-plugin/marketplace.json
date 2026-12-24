@@ -69,6 +69,13 @@
       "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/plugin-presets.git" },
       "category": "productivity",
       "keywords": ["presets", "plugins", "mcp", "skills", "profiles", "mod"]
+    },
+    {
+      "name": "cosmic-seasons",
+      "description": "Seasonal scenes behind your Claude Code conversation in the desktop app. Winter: snow that piles up on the prompt box, that you can dig, roll into snowballs and stack into snowmen.",
+      "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/cosmic-seasons.git" },
+      "category": "productivity",
+      "keywords": ["theme", "seasonal", "snow", "decoration", "mod"]
     }
   ]
 }
