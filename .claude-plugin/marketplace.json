@@ -69,13 +69,6 @@
       "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/plugin-presets.git" },
       "category": "productivity",
       "keywords": ["presets", "plugins", "mcp", "skills", "profiles", "mod"]
-    },
-    {
-      "name": "cosmic-seasons",
-      "description": "Snow behind your Claude Code conversation in the desktop app, from 1 December to 7 January: dig it, roll snowballs and stack snowmen; the x closes it. Dates and each part are settings. The same snow decorates any element of a website (web component, React, Svelte).",
-      "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/cosmic-seasons.git" },
-      "category": "productivity",
-      "keywords": ["theme", "seasonal", "snow", "christmas", "decoration", "web-component", "mod"]
     }
   ]
 }
