@@ -72,10 +72,10 @@
     },
     {
       "name": "cosmic-seasons",
-      "description": "Seasonal scenes behind your Claude Code conversation in the desktop app. Winter: snow you dig, roll into snowballs and stack into snowmen. Summer: a sea with waves and a beach where you build sandcastles.",
+      "description": "Snow behind your Claude Code conversation in the desktop app, from 1 December to 7 January: dig it, roll snowballs and stack snowmen; the x closes it. Dates and each part are settings. The same snow decorates any element of a website (web component, React, Svelte).",
       "source": { "source": "url", "url": "https://github.com/GiuseppeBellamacina/cosmic-seasons.git" },
       "category": "productivity",
-      "keywords": ["theme", "seasonal", "snow", "summer", "decoration", "mod"]
+      "keywords": ["theme", "seasonal", "snow", "christmas", "decoration", "web-component", "mod"]
     }
   ]
 }
